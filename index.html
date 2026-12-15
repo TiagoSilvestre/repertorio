@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repertório</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <main class="pagina">
+    <header class="topo">
+      <h1>Repertório</h1>
+      <p>Músicas agrupadas por estilo. Dentro de cada estilo, o mesmo artista fica junto. O nome da música abre a letra; Cifra abre o acorde.</p>
+    </header>
+
+    <div class="busca-fixa">
+      <label class="somente-leitor" for="busca">Buscar música, artista ou estilo</label>
+      <input id="busca" type="search" placeholder="Buscar música, artista ou estilo" autocomplete="off">
+      <div id="filtros" class="filtros" role="group" aria-label="Filtrar por estilo"></div>
+    </div>
+
+    <p id="resumo" class="resumo" aria-live="polite"></p>
+    <p id="vazio" class="vazio" hidden>Nenhuma música com esse filtro. Tente o nome, o artista ou o estilo.</p>
+    <div id="lista"></div>
+
+    <footer class="rodape">
+      <p>A letra abre no <a href="https://www.letras.mus.br/" target="_blank" rel="noopener noreferrer">Letras</a> e a cifra no <a href="https://www.cifraclub.com.br/" target="_blank" rel="noopener noreferrer">Cifra Club</a>, cada um em uma aba nova. A marcação “artista pelo título” indica faixas que estavam no arquivo sem o nome de quem canta.</p>
+    </footer>
+  </main>
+  <script src="js/musicas.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

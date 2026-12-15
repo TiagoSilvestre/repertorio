@@ -1,0 +1,239 @@
+:root {
+  --papel: #f3efe4;
+  --papel-2: #fffdf8;
+  --tinta: #1e1a16;
+  --tinta-suave: #5c534a;
+  --linha: #e2d8c8;
+  --acento: #8f3d2c;
+  --acento-suave: #f3e4dc;
+  --sombra: 0 10px 30px rgba(60, 40, 20, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--tinta);
+  background:
+    radial-gradient(1200px 500px at 10% -10%, #efe4d2 0%, transparent 55%),
+    var(--papel);
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+  line-height: 1.45;
+}
+
+.pagina {
+  width: min(860px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0 72px;
+}
+
+.topo h1 {
+  margin: 0;
+  font-family: Palatino, "Palatino Linotype", Georgia, serif;
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.topo p {
+  max-width: 38rem;
+  margin: 10px 0 0;
+  color: var(--tinta-suave);
+}
+
+.busca-fixa {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  margin: 28px -16px 8px;
+  padding: 14px 16px 12px;
+  background: color-mix(in srgb, var(--papel) 88%, transparent);
+  backdrop-filter: blur(10px);
+}
+
+#busca {
+  width: 100%;
+  border: 1px solid var(--linha);
+  border-radius: 14px;
+  padding: 14px 16px;
+  font: inherit;
+  font-size: 1.05rem;
+  color: var(--tinta);
+  background: var(--papel-2);
+  box-shadow: var(--sombra);
+}
+
+#busca:focus {
+  outline: 2px solid var(--acento);
+  border-color: transparent;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.chip {
+  border: 1px solid var(--linha);
+  background: var(--papel-2);
+  color: var(--tinta);
+  border-radius: 999px;
+  padding: 7px 12px;
+  font: inherit;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+
+.chip:hover { border-color: #c9b8a4; }
+
+.chip:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 2px;
+}
+
+.chip.ativo {
+  background: var(--tinta);
+  border-color: var(--tinta);
+  color: #f7f1e7;
+}
+
+.resumo {
+  margin: 18px 0 0;
+  color: var(--tinta-suave);
+  font-size: 0.95rem;
+}
+
+.vazio {
+  margin-top: 28px;
+  padding: 22px;
+  border-radius: 16px;
+  background: var(--papel-2);
+  border: 1px dashed var(--linha);
+}
+
+.estilo { margin-top: 34px; }
+
+.estilo h2 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--linha);
+  font-family: Palatino, "Palatino Linotype", Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+
+.estilo h2 span {
+  font-family: "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--tinta-suave);
+}
+
+.artista {
+  margin: 0 0 14px;
+  padding: 12px 14px 6px;
+  background: var(--papel-2);
+  border-radius: 16px;
+  box-shadow: var(--sombra);
+}
+
+.artista h3 {
+  margin: 0 0 4px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--acento);
+}
+
+.artista ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.artista li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px solid var(--linha);
+}
+
+.titulo {
+  color: var(--tinta);
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.titulo:hover { color: var(--acento); }
+
+.titulo:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.nota,
+.inferido {
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 0.75rem;
+  background: var(--acento-suave);
+  color: var(--acento);
+}
+
+.cifra {
+  color: var(--tinta-suave);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.somente-leitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.cifra:hover { color: var(--acento); }
+
+.rodape {
+  margin-top: 40px;
+  color: var(--tinta-suave);
+  font-size: 0.92rem;
+}
+
+.rodape a { color: var(--acento); }
+
+@media (max-width: 640px) {
+  .artista li {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .acoes { justify-content: flex-start; }
+}
