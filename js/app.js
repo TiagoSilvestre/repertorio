@@ -104,7 +104,8 @@
         var contagem = document.createElement("span");
         contagem.textContent = String(quantidade);
         titulo.appendChild(contagem);
-        secao.appendChild(titulo);
+        // 
+        // secao.appendChild(titulo);
         listaEl.appendChild(secao);
       }
 
@@ -114,7 +115,8 @@
         blocoArtista.className = "artista";
         var nome = document.createElement("h3");
         nome.textContent = musica.artista;
-        blocoArtista.appendChild(nome);
+        // 
+        // blocoArtista.appendChild(nome);
         ul = document.createElement("ul");
         blocoArtista.appendChild(ul);
         secao.appendChild(blocoArtista);
@@ -147,13 +149,14 @@
         acoes.appendChild(marca);
       }
 
+      /// Cifra 
       var cifra = document.createElement("a");
-      cifra.className = "cifra";
-      cifra.href = linkCifra(musica);
-      cifra.target = "_blank";
-      cifra.rel = "noopener noreferrer";
-      cifra.textContent = "Cifra";
-      cifra.title = "Abrir a cifra no Cifra Club";
+      cifra.className = "artista-titulo";
+      // cifra.href = linkCifra(musica);
+      //cifra.target = "_blank";
+      // cifra.rel = "noopener noreferrer";
+      cifra.textContent = musica.artista;
+      // cifra.title = "Abrir a cifra no Cifra Club";
       acoes.appendChild(cifra);
 
       item.appendChild(principal);
