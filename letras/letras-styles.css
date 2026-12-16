@@ -1,0 +1,21 @@
+.letra-musica {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+
+    text-align: left;
+    font-size: 50px;
+    line-height: 1.5;
+    font-weight: 500;
+    color: #222;
+}
+
+
+
+@media (max-width: 600px) {
+    .letra-musica {
+        font-size: 50px;
+        line-height: 1.6;
+        padding: 8px;
+    }
+}
