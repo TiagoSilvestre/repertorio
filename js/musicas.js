@@ -14,6 +14,7 @@ window.MUSICAS = [
   { titulo: "Eu Sei", artista: "Papas da Língua", estilo: "Pop rock" },
   { titulo: "Apenas Mais uma de Amor", artista: "Lulu Santos", estilo: "Pop rock" },
   { titulo: "Tempos Modernos", artista: "Lulu Santos", estilo: "Pop rock" },
+  { titulo: "Toda Forma de Amor", artista: "Lulu Santos", estilo: "Pop rock", link:"toda-forma-de-amor" },
   { titulo: "Cedo ou Tarde", artista: "NX Zero", estilo: "Pop rock" },
   { titulo: "Meu Lugar", artista: "Onze:20", estilo: "Pop rock" },
   { titulo: "Primeiros Erros", artista: "Capital Inicial", estilo: "Pop rock", comoNoArquivo: "Capital" },

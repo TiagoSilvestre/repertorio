@@ -126,7 +126,7 @@
       var principal = document.createElement("a");
       principal.className = "titulo";
       principal.href = linkLetras(musica);
-      principal.target = "_blank";
+      principal.target = "";
       principal.rel = "noopener noreferrer";
       principal.textContent = musica.titulo;
       principal.title = "Abrir a letra de " + musica.titulo + " no Letras";
