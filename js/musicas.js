@@ -8,12 +8,12 @@ window.MUSICAS = [
   { titulo: "Sem Radar", artista: "LS Jack", estilo: "Pop rock" },
   { titulo: "Dias Melhores", artista: "Jota Quest", estilo: "Pop rock", link:"dias-melhores" },
   { titulo: "Mar de Gente", artista: "O Rappa", estilo: "Pop rock" },
-  { titulo: "Uma Brasileira", artista: "Os Paralamas do Sucesso", estilo: "Pop rock", comoNoArquivo: "Paralamas" },
-  { titulo: "Aonde Quer Que Eu Vá", artista: "Os Paralamas do Sucesso", estilo: "Pop rock" },
+  { titulo: "Uma Brasileira", artista: "Os Paralamas do Sucesso", estilo: "Pop rock", comoNoArquivo: "Paralamas", link:"uma-brasileira" },
+  { titulo: "Aonde Quer Que Eu Vá", artista: "Os Paralamas do Sucesso", estilo: "Pop rock", link:"aonde-quer-que-eu-va" },
   { titulo: "Meu Erro", artista: "Os Paralamas do Sucesso", estilo: "Pop rock" },
   { titulo: "Eu Sei", artista: "Papas da Língua", estilo: "Pop rock" },
   { titulo: "Apenas Mais uma de Amor", artista: "Lulu Santos", estilo: "Pop rock" },
-  { titulo: "Tempos Modernos", artista: "Lulu Santos", estilo: "Pop rock" },
+  { titulo: "Tempos Modernos", artista: "Lulu Santos", estilo: "Pop rock", link:"tempos-modernos" },
   { titulo: "Toda Forma de Amor", artista: "Lulu Santos", estilo: "Pop rock", link:"toda-forma-de-amor" },
   { titulo: "Cedo ou Tarde", artista: "NX Zero", estilo: "Pop rock" },
   { titulo: "Meu Lugar", artista: "Onze:20", estilo: "Pop rock" },
@@ -35,7 +35,7 @@ window.MUSICAS = [
   { titulo: "Me Odeie", artista: "Reação em Cadeia", estilo: "Rock" },
   { titulo: "Wonderwall", artista: "Oasis", estilo: "Rock" },
   { titulo: "Let It Be", artista: "The Beatles", estilo: "Rock", comoNoArquivo: "beatles" },
-  { titulo: "Misunderstood", artista: "Bon Jovi", estilo: "Rock", inferido: true },
+  { titulo: "Misunderstood", artista: "Bon Jovi", estilo: "Internacional", inferido: true },
   { titulo: "My Sacrifice", artista: "Creed", estilo: "Rock", inferido: true },
 
   { titulo: "Meu Abrigo", artista: "Melim", estilo: "Pop" },
@@ -110,8 +110,8 @@ window.MUSICAS = [
   { titulo: "Vamos Fugir", artista: "Gilberto Gil", estilo: "MPB" },
   { titulo: "Vida de Gado", artista: "Zé Ramalho", estilo: "MPB" },
 
-  { titulo: "Não Quero Dinheiro (Só Quero Amar)", artista: "Tim Maia", estilo: "Soul", comoNoArquivo: "Não quero dinheiro" },
-  { titulo: "Gostava Tanto de Você", artista: "Tim Maia", estilo: "Soul" }
+  { titulo: "Não Quero Dinheiro (Só Quero Amar)", artista: "Tim Maia", estilo: "Soul", comoNoArquivo: "Não quero dinheiro", link:"nao-quero-dinheiro" },
+  { titulo: "Gostava Tanto de Você", artista: "Tim Maia", estilo: "Soul", link:"gostava-tanto-de-voce" }
 ];
 
 window.ORDEM_ESTILOS = [
@@ -125,5 +125,6 @@ window.ORDEM_ESTILOS = [
   "Forró",
   "Sertanejo",
   "MPB",
-  "Soul"
+  "Soul", 
+  "Internacional"
 ];
