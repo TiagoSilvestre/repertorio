@@ -106,7 +106,6 @@ window.MUSICAS = [
 
   { titulo: "Sina", artista: "Djavan", estilo: "MPB" },
   { titulo: "Eu Te Devoro", artista: "Djavan", estilo: "MPB", comoNoArquivo: "Devoro" },
-  { titulo: "Palpite", artista: "Adriana Calcanhotto", estilo: "MPB", comoNoArquivo: "Adriana calcanhoto" },
   { titulo: "Vamos Fugir", artista: "Gilberto Gil", estilo: "MPB" },
   { titulo: "Vida de Gado", artista: "Zé Ramalho", estilo: "MPB", link:"vida-de-gado" },
 
